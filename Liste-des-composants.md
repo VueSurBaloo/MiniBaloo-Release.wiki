@@ -4,3 +4,4 @@ Cette page présente la liste des composants du projet MiniBaloo.
 - [W1049B030](https://www.digikey.ca/en/products/detail/pulse-electronics/W1049B030/3533120)
 - [GSD090012SEU](https://www.digikey.ca/en/products/detail/amphenol-cs-commercial-products/GSD090012SEU/13683164)
 - [4666](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4666/13175534)
+- [313070004](https://www.digikey.ca/en/products/detail/seeed-technology-co-ltd/313070004/5488049)
