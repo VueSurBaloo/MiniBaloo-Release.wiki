@@ -5,3 +5,4 @@ Cette page présente la liste des composants du projet MiniBaloo.
 - [GSD090012SEU](https://www.digikey.ca/en/products/detail/amphenol-cs-commercial-products/GSD090012SEU/13683164)
 - [4666](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4666/13175534)
 - [313070004](https://www.digikey.ca/en/products/detail/seeed-technology-co-ltd/313070004/5488049)
+- [Solar panel/charger](https://www.youtube.com/watch?v=37kGva3NW8w&list=PL3XBzmAj53Rl6hxunDxEm4V98qK_75g-m&index=2)
